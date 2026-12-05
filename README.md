@@ -50,8 +50,7 @@
 
  
 
-### **_A complete working example (neon\_demo\_pack) and more detailed guide is available via the MediaFire link found here: [Immersive Bowling Animation Pack - Creator Guide](https://www.mediafire.com/folder/6w1vxd45e2xed/Immersive_Bowling_Animation_Pack_-_Creator_Guide)
-. Copy it and swap in your own frames to follow along with me in the video and learn faster._**
+### **_A complete working example and detailed guide is available via the MediaFire link found here: [Immersive Bowling Animation Pack - Creator Guide](https://www.mediafire.com/folder/6w1vxd45e2xed/Immersive_Bowling_Animation_Pack_-_Creator_Guide). Copy it and swap in your own frames to follow along with me in the video and learn faster._**
 
 ***
 
