@@ -32,6 +32,17 @@
         "version": "1.0.0"
     }
     ```
+
+    | key | meaning | default |
+    |---|---|---|
+    | `fps` | frames per second (1-60) | 12 |
+    | `loop` | repeat, or hold the last frame | true |
+    | `duration` | how long it shows, in ticks (20 = 1 s) | 90 |
+    | `label` | also draw the text label (STRIKE! etc.) | true |
+    | `weight` | chance when several animations match equally (1-10) | 1 |
+    | `priority` | higher beats lower among matching animations | 0 |
+    | `when.events` | `none gutter split spare strike turkey perfect`; leave out for "any roll" | any |
+    | `pins_knocked` / `pins_left` / `ball` | only when the roll is in this range | any |
     
 5.  _Zip all of the files in your root folder,_ **_(DO NOT USE 7-Zip or any other zipping software to create your ZIP folder. Use only the integrated ZIP feature in the Windows File Explorer! Using any other software will not encode the ZIP file correctly for the mod and will not load in the mod),_** _or leave it as a folder if you want to go with the advanced version. (Check the video in the mod description or watch the video posted on my YouTube channel for more information)_
 6.  _In Minecraft, press K (or use the Animation Packs button above the Bowling Terminal), then drag the zip or folder onto the window._
